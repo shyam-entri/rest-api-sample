@@ -1,0 +1,118 @@
+
+API ?
+    - application programming interface
+    - set of rules and protocols to communicate with each other.
+
+expenses | incomes 
+    - diff categories
+    - income - salary, credi card, freelancing
+    - expense - rent, food, travel, fashion, fuel, maintainance etc
+
+    - july - 25000
+    - expense - 22500
+    - balance - 2500 -> ob next month
+    - 
+    - aug - 2500 + 
+    - device - reset => lost (internal storage)
+
+    - re install -> data ? : no
+    - cloud data save -> device connect - medium
+    - open - rqst -> medium -> cloud
+    - device <- response <- medium <- cloud
+
+- it enable data exchange b/w applications
+- complex operations simple request
+- api - db, services etc
+- it allow specific protocols and data formats
+
+
+REST API - Representational State Transfer
+SOAP API - Simple Object Access Protocols
+
+
+REST API
+    - set of rules that allows different s/w applications to communicate with each other - over the internet using HTTP methods
+    - HTTP methods 
+    - client -> server
+    - layered system
+
+    - GET, POST, PUT, DELETE -> HTTP
+
+    - client request data
+    - server responds with resources
+    - json, xml
+    - JSON 
+    - each request independent
+    - url
+
+- Advantage
+    - simplicity
+    - independent
+    - platform independent
+    - fast, lightwieght
+    - web standards
+
+
+    'key': value,
+    'key2': {
+            'key3': {
+            
+                    }
+            }
+
+
+GET
+ - retrieving data
+ - fetch data from server
+ - read only op
+ - request body : no
+
+POST
+ - creating data
+ - create new resources on server
+ - request body: yes
+ - return - confirmation
+
+PUT
+ - update existing resources
+ - replace
+ - unique id - post id
+
+DELETE
+ - remove data from server
+ - unique id
+ - confirmation return
+
+
+
+models 
+    - model class
+    - list<model_class_name> list_name = [
+       modelClass(),
+       modelClass(),
+       modelClass(),
+     ];
+
+    - api data format =>
+    [
+      {
+        'key' : value,
+        'key2': value,
+
+        'key3': value,
+      },
+      
+      {
+        'key' : value,
+        'key2': value,
+
+        'key3': value,
+      },
+      
+        {
+        'key' : value,
+        'key2': value,
+
+        'key3': value,
+      },
+    ]
